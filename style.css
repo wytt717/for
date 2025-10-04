@@ -86,7 +86,7 @@ html, body {
 /* 📮 Форма регистрации */
 .signup-block {
   position: fixed;
-  bottom: 10%;
+  bottom: 5%;
   right: 80px;
   z-index: 1000;
   max-width: 400px;
@@ -163,10 +163,11 @@ html, body {
 
 .text-window {
   position: relative;
-  max-width: 50%; /* максимальная ширина окна */
-  min-width: 38%; /* минимальная ширина */
-  margin-left: 75px; /* небольшой отступ слева */
+  max-width: 20%; /* максимальная ширина окна */
+  min-width: 15%; /* минимальная ширина */
+  margin-left: 70%; /* небольшой отступ слева */
   margin-right: auto; /* основной отступ справа */
+  height: 400px;
   background-color: rgba(0, 0, 0, 0.6); /* тёмный полупрозрачный фон */
   color: white;
   padding: 20px 30px;
